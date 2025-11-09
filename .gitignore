@@ -1,0 +1,3 @@
+shortener.db
+__pycache__/
+*.pyc
